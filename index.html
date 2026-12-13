@@ -17,6 +17,8 @@ body:before{background:#1268ff;top:-130px;left:-110px}body:after{background:#00a
 main{width:min(100%,470px);margin:auto;animation:rise .8s ease both}
 .card{background:var(--panel);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:28px;padding:25px;box-shadow:0 24px 70px #000b,0 0 26px #087bff22;border-color:rgba(47,139,255,.58)}
 .hero{text-align:center;padding:8px 0 20px}
+.crown{width:58px;height:48px;display:block;margin:0 auto -2px;filter:drop-shadow(0 0 7px #168bff) drop-shadow(0 0 16px #168bff99);animation:crownGlow 3s ease-in-out infinite}
+@keyframes crownGlow{0%,100%{filter:drop-shadow(0 0 6px #168bff) drop-shadow(0 0 12px #168bff88);transform:translateY(0)}50%{filter:drop-shadow(0 0 12px #65c7ff) drop-shadow(0 0 22px #168bff);transform:translateY(-3px)}}
 .avatar{width:116px;height:116px;margin:0 auto 14px;border-radius:32px;display:block;object-fit:cover;object-position:center 42%;border:2px solid #58b5ff;box-shadow:0 0 0 6px #087bff44,0 0 28px #168bff99,0 12px 35px #0008;animation:glow 4s infinite}
 h1{font-size:25px;letter-spacing:2px;margin:8px 0}.tag{font-size:13px;color:var(--muted);letter-spacing:1.5px}
 .section-label{text-align:left;color:#8ecbff;font-size:11px;letter-spacing:2px;font-weight:800;margin:18px 2px 10px}
@@ -44,6 +46,12 @@ canvas{width:min(100%,320px);height:auto;aspect-ratio:1;display:block;margin:aut
 <body>
 <main><section class="card">
 <header class="hero">
+ <svg class="crown" viewBox="0 0 100 78" role="img" aria-label="Neon blue crown" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="crownFill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8f8ff"/><stop offset=".45" stop-color="#55baff"/><stop offset="1" stop-color="#0754d1"/></linearGradient></defs>
+  <path d="M12 23 30 40 49 9 69 40 88 22 79 63 21 63Z" fill="#0b3d91" fill-opacity=".65" stroke="#52baff" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M12 23 30 40 49 9 69 40 88 22 79 63 21 63Z" fill="url(#crownFill)" fill-opacity=".38" stroke="#b8e8ff" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M21 70H79" stroke="#b8e8ff" stroke-width="5" stroke-linecap="round"/><circle cx="12" cy="21" r="5" fill="#dff7ff"/><circle cx="49" cy="8" r="6" fill="#dff7ff"/><circle cx="88" cy="20" r="5" fill="#dff7ff"/>
+ </svg>
  <img class="avatar" src="assets/profile-photo.webp" alt="Profile photo" />
  <h1>MY DIGITAL PROFILE</h1>
  <div class="tag">CONNECT · FOLLOW · PLAY</div>
