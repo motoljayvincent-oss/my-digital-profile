@@ -3,29 +3,30 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101827">
+<meta name="theme-color" content="#4b0718">
 <title>JVMXX | Digital Profile</title>
 <style>
-:root{--ink:#f8fafc;--muted:#b9c5d6;--panel:rgba(17,27,46,.78);--line:rgba(190,210,255,.18)}
+:root{--ink:#f8fafc;--muted:#b9c5d6;--panel:rgba(48,8,22,.78);--line:rgba(255,205,215,.20)}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;padding:28px 15px 38px;font-family:Inter,Arial,sans-serif;color:var(--ink);background:linear-gradient(135deg,#080d1c,#17243d 48%,#241b3c);overflow-x:hidden}
+body{margin:0;min-height:100vh;padding:28px 15px 38px;font-family:Inter,Arial,sans-serif;color:var(--ink);background:linear-gradient(135deg,rgba(35,3,13,.35),rgba(55,5,22,.38)),url("assets/burgundy-bg.png") center/cover fixed;overflow-x:hidden}
 body:before,body:after{content:"";position:fixed;width:360px;height:360px;border-radius:50%;filter:blur(90px);opacity:.32;z-index:-1;animation:float 12s ease-in-out infinite alternate}
-body:before{background:#3b82f6;top:-130px;left:-110px}body:after{background:#a855f7;right:-120px;bottom:-140px;animation-delay:-5s}
+body:before{background:#9f1239;top:-130px;left:-110px}body:after{background:#be123c;right:-120px;bottom:-140px;animation-delay:-5s}
 @keyframes float{to{transform:translate(55px,45px) scale(1.18)}}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
-@keyframes glow{0%,100%{box-shadow:0 0 18px #60a5fa22}50%{box-shadow:0 0 30px #a78bfa55}}
+@keyframes glow{0%,100%{box-shadow:0 0 18px #fb718522}50%{box-shadow:0 0 30px #e11d4855}}
 main{width:min(100%,470px);margin:auto;animation:rise .8s ease both}
 .card{background:var(--panel);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:28px;padding:25px;box-shadow:0 24px 70px #0007}
 .hero{text-align:center;padding:8px 0 20px}
-.avatar{width:88px;height:88px;margin:0 auto 14px;border-radius:28px;display:grid;place-items:center;font-size:34px;font-weight:900;letter-spacing:1px;background:linear-gradient(135deg,#60a5fa,#a78bfa 55%,#f0abfc);color:#101827;animation:glow 4s infinite}
+.avatar{width:116px;height:116px;margin:0 auto 14px;border-radius:32px;display:block;object-fit:cover;object-position:center 42%;border:2px solid #fda4af99;box-shadow:0 0 0 6px #88133730,0 12px 35px #0008;animation:glow 4s infinite}
 h1{font-size:25px;letter-spacing:2px;margin:8px 0}.tag{font-size:13px;color:var(--muted);letter-spacing:1.5px}
-.section-label{text-align:left;color:#c7d2fe;font-size:11px;letter-spacing:2px;font-weight:800;margin:18px 2px 10px}
+.section-label{text-align:left;color:#fecdd3;font-size:11px;letter-spacing:2px;font-weight:800;margin:18px 2px 10px}
 .links{display:grid;gap:11px}
 .link{display:flex;align-items:center;gap:13px;padding:14px 15px;border-radius:16px;text-decoration:none;color:white;background:linear-gradient(110deg,#ffffff12,#ffffff08);border:1px solid var(--line);transition:transform .2s,border-color .2s,background .2s}
-.link:hover,.link:focus-visible{transform:translateY(-3px);border-color:#93c5fd88;background:#ffffff18;outline:none}
+.link:hover,.link:focus-visible{transform:translateY(-3px);border-color:#fda4af88;background:#ffffff18;outline:none}
 .brand{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:#ffffff13;flex:none}
 .brand svg{width:22px;height:22px;display:block}.link-text{font-weight:700;font-size:14px}.handle{display:block;color:var(--muted);font-size:12px;font-weight:400;margin-top:3px}.arrow{margin-left:auto;color:#cbd5e1;font-size:19px}
 .info{background:#0b1426a8;border:1px solid var(--line);border-radius:17px;padding:15px;text-align:left;font-size:13px;line-height:1.8;color:#dbeafe}
+.game-profiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}.game-card{min-width:0;padding:12px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#ffffff16,#ffffff08);text-align:center;box-shadow:0 12px 30px #0003;transition:transform .2s,border-color .2s}.game-card:hover{transform:translateY(-4px);border-color:#c4b5fd88}.game-card img{width:76px;height:76px;object-fit:cover;border-radius:19px;border:1px solid #ffffff35;box-shadow:0 7px 18px #0006}.game-card strong{display:block;font-size:12px;line-height:1.35;margin:9px 0 5px}.game-card span{display:block;color:var(--muted);font-size:11px;line-height:1.5;overflow-wrap:anywhere}.game-card a{color:inherit;text-decoration:none}.game-card a:focus-visible{outline:2px solid #fda4af;outline-offset:4px;border-radius:12px}
 .info strong{color:white}.game{margin-top:20px;background:#0b1426b8;border:1px solid var(--line);border-radius:19px;padding:16px}
 .game h2{font-size:18px;margin:0 0 5px}.game p{font-size:12px;line-height:1.5;color:var(--muted);margin:0 0 13px}
 canvas{width:min(100%,320px);height:auto;aspect-ratio:1;display:block;margin:auto;background:linear-gradient(145deg,#07101e,#0d1b2c);border:1px solid #7185a955;border-radius:13px;touch-action:none}
@@ -33,16 +34,17 @@ canvas{width:min(100%,320px);height:auto;aspect-ratio:1;display:block;margin:aut
 .controls button,.start{border:1px solid #ffffff22;border-radius:12px;background:#273b5b;color:white;font-size:19px;font-weight:800;min-height:45px;cursor:pointer;touch-action:manipulation}
 .controls button:active,.start:active{transform:scale(.95);background:#45658e}
 .controls .empty{visibility:hidden}.game-actions{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:8px}
-.start{font-size:13px;padding:0 18px;background:linear-gradient(100deg,#60a5fa,#a78bfa);color:#101827;border:0}
+.start{font-size:13px;padding:0 18px;background:linear-gradient(100deg,#fb7185,#be123c);color:#fff;border:0}
 .score{text-align:center;color:#cbd5e1;font-size:12px;margin-top:10px;min-height:18px}
 .note{text-align:center;color:#8190a9;font-size:11px;margin:17px 0 0}
+@media(max-width:360px){.game-profiles{grid-template-columns:1fr}.card{padding:18px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <main><section class="card">
 <header class="hero">
- <div class="avatar">J</div>
+ <img class="avatar" src="assets/profile-photo.webp" alt="Profile photo" />
  <h1>MY DIGITAL PROFILE</h1>
  <div class="tag">CONNECT · FOLLOW · PLAY</div>
 </header>
@@ -61,8 +63,11 @@ canvas{width:min(100%,320px);height:auto;aspect-ratio:1;display:block;margin:aut
   <span class="link-text">TikTok<span class="handle">@jvmxx1</span></span><span class="arrow">↗</span>
  </a>
 </nav>
-<div class="section-label">GAME PROFILES</div>
-<div class="info"><strong>🎮 MOBILE LEGENDS</strong><br>Player ID: 380858366<br>Server ID: 3770<hr style="border:0;border-top:1px solid #ffffff20;margin:9px 0"><strong>⚔️ HONOR OF KINGS</strong><br>UID: 16015133948375789974</div>
+<div class="section-label">MY GAMES</div>
+<div class="game-profiles">
+ <article class="game-card"><a href="https://play.google.com/store/apps/details?id=com.mobile.legends" target="_blank" rel="noopener noreferrer"><img src="https://is4-ssl.mzstatic.com/image/thumb/Purple126/v4/47/80/c3/4780c384-2b37-f9be-8a36-5831e40f0194/AppIcon-1x_U007emarketing-0-6-0-85-220.png/512x512bb.webp" alt="Mobile Legends app icon"><strong>Mobile Legends</strong></a><span>Player ID: 380858366</span><span>Server ID: 3770</span></article>
+ <article class="game-card"><a href="https://play.google.com/store/apps/details?id=com.levelinfinite.sgameGlobal" target="_blank" rel="noopener noreferrer"><img src="https://pbs.twimg.com/profile_images/2021153617730994176/hp5MNcsw.jpg" alt="Honor of Kings game artwork"><strong>Honor of Kings</strong></a><span>UID</span><span>16015133948375789974</span></article>
+</div>
 <section class="game">
  <h2>🐍 Snake Game</h2><p>Tap Start, then use the arrow buttons or keyboard. On mobile, swipe on the game board too.</p>
  <canvas id="board" width="320" height="320" aria-label="Playable Snake game"></canvas>
